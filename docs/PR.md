@@ -6,8 +6,8 @@ Adds the `chimyves/mcode-quota-bar` Desktop Extension Plugin: a compact status b
 
 MiniMax Code Desktop users can see how much of their subscription quotas they have used without leaving the conversation:
 
-- The band shows used percentages for OpenCode Go (5-hour / weekly / monthly) and Zhipu Coding Plan (5-hour / weekly / monthly MCP), with `偏高` / `已用尽` tags at 80% / 100%. Only plans added and enabled in MiniMax Code's `custom_provider` are shown; when none is added the band stays hidden.
-- A **详情** button opens a side panel with progress bars, reset countdowns, a manual refresh button, and setup/error hints. The About card lists only the console links for plans that are added and enabled.
+- The band shows used percentages for OpenCode Go (5-hour / weekly / monthly) and Zhipu Coding Plan (5-hour / weekly / monthly MCP). A window at 80% or more shows a `High` tag, and 100% or more shows `Exhausted`. Only plans added and enabled in MiniMax Code's `custom_provider` are shown; when none is added the band stays hidden.
+- A **Details** button opens a side panel with progress bars, reset countdowns, a manual **Refresh** button, and setup/error hints. The **About** card lists only the console links for plans that are added and enabled.
 - Transient failures are tolerated: a failed refresh or provider error is shown only after two consecutive failed refreshes; the last good snapshot stays visible until then, and the failure streak resets on success.
 - Usage refreshes on session start, every 1 minute, after each turn (throttled to one request per 15 seconds), and on demand.
 - The band, pane and messages follow MiniMax Code's language setting (Chinese / English), detected by the bundled server from `minimax-agent-config.json` / `MAVIS_ELECTRON_LOCALE` with a system-locale fallback.
@@ -15,7 +15,7 @@ MiniMax Code Desktop users can see how much of their subscription quotas they ha
 Example prompt:
 
 ```text
-查看 OpenCode Go 和智谱 Coding Plan 的套餐用量
+Show OpenCode Go and Zhipu Coding Plan quota usage
 ```
 
 Expected result: the band shows the current usage for both providers, and the side panel lists every quota window with its used percentage, progress bar and reset time.
@@ -30,7 +30,7 @@ Expected result: the band shows the current usage for both providers, and the si
 - [x] Network destinations and data handled by the plugin are disclosed.
 - [x] No credentials, private endpoints, hidden telemetry, installers, symlinks, or native binaries are included.
 - [x] Every scaffold placeholder has been replaced.
-- [ ] `npm run check` passes. (`npm run validate` passes; `npm run test` has an environment-only failure on Windows — see Evidence.)
+- [ ] `npm run check` passes. (`npm run validate` passes; `npm run test` has an environment-only failure on Windows - see Evidence.)
 
 ### Desktop Extensions
 
