@@ -1,0 +1,3 @@
+.minimax-plugin/types/
+tsconfig.json
+node_modules/
